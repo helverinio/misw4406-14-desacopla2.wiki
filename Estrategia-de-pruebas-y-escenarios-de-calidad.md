@@ -1,5 +1,4 @@
-# Estrategia de Pruebas 
-## Sistema de Gestión de Partners con Arquitectura de Microservicios
+# Sistema de Gestión de Partners con Arquitectura de Microservicios
 ---
 Este documento define la estrategia de pruebas para validar **3 atributos de calidad críticos** en nuestro sistema de microservicios implementado con Apache Pulsar y Saga pattern. Los escenarios seleccionados están **basados en los componentes realmente implementados** en el proyecto.
 
